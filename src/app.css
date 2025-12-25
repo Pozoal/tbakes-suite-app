@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+
+@theme{
+    /* --color-primary-600: oklch(0.546 0.245 262.881);
+    --color-primary-500: oklch(0.623 0.214 259.815); */
+
+    --color-primary-600: #6D28D9;
+    --color-primary-500: #5B21B6;
+}
+
+body{
+    font-family: "Outfit", serif;
+}
